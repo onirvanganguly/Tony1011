@@ -3,7 +3,7 @@ import json
 import requests
 import websockets
 
-TOKEN = "MTQwNjYxNzI5MzExNDMxMDc3Ng.Gc1X6_.Y3QxprefhwG95U_QiN4x8FmB3ZDakMEuzv9kRw"
+TOKEN = "MTUwMTYwMzE0NzQ5MDAwNTA5Mg.GnuG_x.POUBV_vgi-XhWqZAjViqoMfFKu7v0_nf7vckeY"
 GUILD_ID = "537689878553690112"
 CHANNEL_ID = "732284507654455350"
 
